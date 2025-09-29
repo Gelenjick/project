@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация и авторизация</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="form-wrapper active" id="login-form">
+                <h2>Вход в аккаунт</h2>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <input type="email" id="loginEmail" required>
+                        <label for="loginEmail">Email</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="loginPassword" required>
+                        <label for="loginPassword">Пароль</label>
+                    </div>
+                    <button type="submit" class="btn">Войти</button>
+                </form>
+                <p class="form-switch">
+                    Нет аккаунта? <a href="#" id="show-register">Зарегистрироваться</a>
+                </p>
+                <div class="message" id="loginMessage"></div>
+            </div>
+
+            <div class="form-wrapper" id="register-form">
+                <h2>Создать аккаунт</h2>
+                <form id="registerForm">
+                    <div class="input-group">
+                        <input type="text" id="registerName" required>
+                        <label for="registerName">Имя</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="registerEmail" required>
+                        <label for="registerEmail">Email</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="registerPassword" required>
+                        <label for="registerPassword">Пароль</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="confirmPassword" required>
+                        <label for="confirmPassword">Подтвердите пароль</label>
+                    </div>
+                    <button type="submit" class="btn">Зарегистрироваться</button>
+                </form>
+                <p class="form-switch">
+                    Уже есть аккаунт? <a href="#" id="show-login">Войти</a>
+                </p>
+                <div class="message" id="registerMessage"></div>
+            </div>
+
+            <div class="user-panel" id="user-panel">
+                <h2>Добро пожаловать, <span id="userName"></span>!</h2>
+                <p>Вы успешно авторизованы в системе</p>
+                <button class="btn logout-btn" id="logoutBtn">Выйти</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
